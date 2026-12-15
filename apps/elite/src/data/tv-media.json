@@ -10,11 +10,11 @@
       "type": "image"
     },
     "party": {
-      "title": "Elite Dance Studio · Bachata & Zouk Party · 12.12.2026",
-      "file": "/neon_bachata_and_zouk_party_poster.png",
+      "title": "Elite Dance Studio · Bachata & Zouk Party · 19.12.2026",
+      "file": "/Neon Bachata Zouk Party Berlin.png",
       "seconds": 14,
       "type": "image",
-      "fallbackSrc": "events/neon_bachata_and_zouk_party_poster.png"
+      "fallbackSrc": "events/Neon Bachata Zouk Party Berlin.png"
     },
     "review": {
       "title": "Google Review",

@@ -17,7 +17,7 @@ const posters = tvMedia.posters.map((item) => ({
 }));
 const videos = ["https://pub-78965290644946caade1e59ed21bf9ce.r2.dev/tv/videos/Video%20TV.mp4"];
 const initialVideo = videos[0] || "";
-const TV_ASSET_VERSION = "20261211-party-tv-v1";
+const TV_ASSET_VERSION = "20261219-party-tv-v1";
 const versionedMedia = (path: string) => {
   const url = new URL(path.startsWith("https://") ? path : remoteMedia(path));
   url.searchParams.set("v", TV_ASSET_VERSION);

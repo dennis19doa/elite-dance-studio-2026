@@ -4,12 +4,15 @@ import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 
 import site from "../data/site.json";
+
+const partyPoster = "https://pub-78965290644946caade1e59ed21bf9ce.r2.dev/Elite-Dance-Party-19.12.webp";
+const partyTvPoster = "https://pub-78965290644946caade1e59ed21bf9ce.r2.dev/Neon%20Bachata%20Zouk%20Party%20Berlin.png";
 ---
 
 <BaseLayout
   title="Bachata & Zouk Party jeden Samstag | Elite Dance Studio Berlin"
   description="Jeden Samstag Bachata & Zouk im Elite Dance Studio Berlin: Pre-Party Workshops, zwei Räume, Social Dancing und die Möglichkeit auf kostenlosen Party-Eintritt über Instagram."
-  image="/media/events/bachata-zouk-party-24-10-2026.webp?v=20261024"
+  image={partyTvPoster}
   bodyClass="events-page-v20"
 >
   <SiteHeader brand={site.brand} nav={site.nav} />
@@ -35,7 +38,9 @@ import site from "../data/site.json";
 
       <div class="events-party-hero-poster-v20">
         <img
-          src="/media/events/bachata-zouk-party-24-10-2026.webp?v=20261024"
+          src={partyPoster}
+          data-fallback={partyTvPoster}
+          onerror="this.onerror=null;this.src=this.dataset.fallback"
           alt="Bachata und Zouk Party jeden Samstag im Elite Dance Studio Berlin"
         />
       </div>
@@ -49,7 +54,9 @@ import site from "../data/site.json";
     <section class="saturday-party-v20" id="saturday-party" aria-labelledby="saturday-party-title">
       <figure class="saturday-poster-v20">
         <img
-          src="/media/events/bachata-zouk-party-24-10-2026.webp?v=20261024"
+          src={partyPoster}
+          data-fallback={partyTvPoster}
+          onerror="this.onerror=null;this.src=this.dataset.fallback"
           alt="Aktuelles Poster der Bachata und Zouk Party im Elite Dance Studio"
           loading="lazy"
         />
@@ -57,7 +64,7 @@ import site from "../data/site.json";
 
       <div class="saturday-info-v20">
         <div class="saturday-heading-v20">
-          <span>Jeden Samstag · 24.10.2026</span>
+          <span>Jeden Samstag · 19.12.2026</span>
           <h2 id="saturday-party-title">Dein Samstag bei Elite.</h2>
           <p>Zwei Räume, zwei Communities und ein Abend zum Tanzen.</p>
         </div>
@@ -66,15 +73,14 @@ import site from "../data/site.json";
           <div class="saturday-slot-v20">
             <time>19:00–20:00</time>
             <div>
-              <strong>Zouk Pre-Party Workshop</strong>
-              <span>Startet im Oktober</span>
+              <strong>Lambada Pre-Party Workshop mit Hellen</strong>
             </div>
           </div>
 
           <div class="saturday-slot-v20">
             <time>20:00–21:00</time>
             <div>
-              <strong>Bachata Pre-Party Workshop mit Elena</strong>
+              <strong>Bachata Pre-Party Workshop mit Luca & Dennis</strong>
               <span>13€ oder Urban Sports Club</span>
             </div>
           </div>
@@ -83,7 +89,7 @@ import site from "../data/site.json";
             <time>20:00</time>
             <div>
               <strong>Zouk Party · zweiter Raum</strong>
-              <span>Ab Oktober · 5€ oder USC</span>
+              <span>5€ oder USC</span>
             </div>
           </div>
 
